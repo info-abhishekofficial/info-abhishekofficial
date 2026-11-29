@@ -27,6 +27,7 @@ FormSizer is live. Next: interview-prep tools, then a privacy-first expense trac
 | Project | What it does | Stack | Links |
 |---|---|---|---|
 | **FormSizer** | Resizes photos, signatures, PDFs and Word files to the exact size an Indian exam or government form asks for. **Files never leave your device.** | Angular 22, PWA, .NET 10 minimal API, SQLite, on-device image and PDF engines, Cloudflare Pages | [formsizer.com](https://formsizer.com) |
+| **TrackMate** (early beta) | Gym and daily health tracker with workout plans, set logging, exercise videos, water, meal and sleep tracking, and body measurements. Built with Google AI Studio; not yet fully tested. | React, TypeScript, Firebase Auth, Firestore, PWA | [trackmate-1.ai.studio](https://trackmate-1.ai.studio) |
 
 **Proof it is real work:** 247 web tests, 23 API tests and a green CI pipeline. A privacy check in CI that fails the build on any outside request. A licence audit. A bug found by testing with real files and fixed.
 
