@@ -27,9 +27,9 @@ FormSizer and KharchaLog are live. Next: interview-prep tools.
 | Project | What it does | Stack | Links |
 |---|---|---|---|
 | **FormSizer** | Resizes photos, signatures, PDFs and Word files to the exact size an Indian exam or government form asks for. **Files never leave your device.** | Angular 22, PWA, .NET 10 minimal API, SQLite, on-device image and PDF engines, Cloudflare Pages | [formsizer.com](https://formsizer.com) |
-| **TrackMate** (early beta) | Gym and daily health tracker with workout plans, set logging, exercise videos, water, meal and sleep tracking, and body measurements. Built with Google AI Studio; not yet fully tested. | React, TypeScript, Firebase Auth, Firestore, PWA | [trackmate-1.ai.studio](https://trackmate-1.ai.studio) |
+| **Zancada** (early beta) | Gym and daily health tracker with workout plans, set logging, exercise videos, water, meal and sleep tracking, and body measurements. Built with Google AI Studio; not yet fully tested. | React, TypeScript, Firebase Auth, Firestore, PWA | [trackmate-1.ai.studio](https://trackmate-1.ai.studio) |
 | **KharchaLog** (showcase release) | Free expense tracker for India. Log a spend in two taps, see monthly totals and sync across devices. It never reads your SMS. | Ionic, Angular, ASP.NET Core API | [kharchalog.in](https://kharchalog.in) |
-| **My Astra** (early build) | A voice-controlled personal assistant for daily life with a sci-fi holographic look. Speak or type to track water, food, gym, money, medicines, to-dos and reminders. | HTML, three.js, Expo | Private build |
+| **Aguante** (early build) | A voice-controlled personal assistant for daily life with a sci-fi holographic look. Speak or type to track water, food, gym, money, medicines, to-dos and reminders. | HTML, three.js, Expo | Private build |
 
 **Proof it is real work:** 247 web tests, 23 API tests and a green CI pipeline. A privacy check in CI that fails the build on any outside request. A licence audit. A bug found by testing with real files and fixed.
 
@@ -40,6 +40,7 @@ FormSizer and KharchaLog are live. Next: interview-prep tools.
 | **DotNetDrill** | Interview practice for C#, ASP.NET Core, EF Core and SQL, with real system-design scenarios. | I need it myself, and it is a good showcase of multi-tenant APIs and tests. |
 | **ResumeRaah** | Resume builder and job tracker in Indian formats for freshers. | Most tools are priced in USD and ignore Indian résumé formats. |
 | **PadhaiLog** | Study timer, streaks and mock-test tracker for exam aspirants. | Built for UPSC, JEE, NEET and GATE habits. Validated with real users first. |
+| **Robot pet** | A pet-like robot. | In design now. |
 | **Portfolio site** | One page per project: problem, users, what broke, one number. | The case studies behind everything above. |
 
 Names are working titles and may change. I validate each idea with real users before building it out.
