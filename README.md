@@ -36,6 +36,7 @@ FormSizer is live. Next: interview-prep tools, then a privacy-first expense trac
 | Project | The idea | Status |
 |---|---|---|
 | **KharchaLog** (working title) | A private UPI and bank expense tracker for Android. Everything stays on the phone. | Parser and app scaffold built. Paused to study competing apps before building more. |
+| **My Astra** (early build) | A voice-controlled personal assistant for daily life with a sci-fi holographic look. Speak or type to track water, food, gym, money, medicines, to-dos and reminders. | Web app and test iPhone build made. Android not built yet. Code is private. |
 
 ### 🔭 Coming up
 
