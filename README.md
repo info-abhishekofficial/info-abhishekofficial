@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://buildwithabhishek.dev"><img alt="Portfolio: buildwithabhishek.dev" src="https://img.shields.io/badge/PORTFOLIO-buildwithabhishek.dev-2b59ff?style=for-the-badge"></a>
   <a href="https://formsizer.com"><img alt="Live: formsizer.com" src="https://img.shields.io/badge/LIVE-formsizer.com-6d28d9?style=for-the-badge"></a>
   <a href="https://www.linkedin.com/in/digital-abhishek/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-digital--abhishek-0a66c2?style=for-the-badge"></a>
   <img alt="Open to senior .NET and forward deployed engineer roles" src="https://img.shields.io/badge/OPEN%20TO-Senior%20.NET%20%7C%20FDE-ff5fa2?style=for-the-badge">
@@ -12,12 +13,14 @@
 
 I build enterprise .NET systems by day and **small, useful products for real people** by night. 4+ years in cargo and logistics software at Cargo Flash InfoTech, based in Lucknow, India. I'm moving toward **Senior .NET Developer** and **Forward Deployed Engineer** roles, so I ship things people actually use and write down what broke.
 
+🌐 **Portfolio:** [buildwithabhishek.dev](https://buildwithabhishek.dev), a 3D walkthrough of my work and apps.
+
 ```text
 $ whoami
 abhishek --role ".NET Full Stack" --home "Lucknow, IN" --mode "shipping in public"
 
 $ cat now.txt
-FormSizer and KharchaLog are live. Next: interview-prep tools.
+FormSizer, KharchaLog, Zancada and Aguante are live. Android and iPhone builds now run in GitHub Actions.
 ```
 
 ## 🚀 What I ship
@@ -27,9 +30,9 @@ FormSizer and KharchaLog are live. Next: interview-prep tools.
 | Project | What it does | Stack | Links |
 |---|---|---|---|
 | **FormSizer** | Resizes photos, signatures, PDFs and Word files to the exact size an Indian exam or government form asks for. **Files never leave your device.** | Angular 22, PWA, .NET 10 minimal API, SQLite, on-device image and PDF engines, Cloudflare Pages | [formsizer.com](https://formsizer.com) |
-| **Zancada** (early beta) | Gym and daily health tracker with workout plans, set logging, exercise videos, water, meal and sleep tracking, and body measurements. Built with Google AI Studio; not yet fully tested. | React, TypeScript, Firebase Auth, Firestore, PWA | [trackmate-1.ai.studio](https://trackmate-1.ai.studio) |
-| **KharchaLog** (showcase release) | Free expense tracker for India. Log a spend in two taps, see monthly totals and sync across devices. It never reads your SMS. | Ionic, Angular, ASP.NET Core API | [kharchalog.in](https://kharchalog.in) |
-| **Aguante** (early build) | A voice-controlled personal assistant for daily life with a sci-fi holographic look. Speak or type to track water, food, gym, money, medicines, to-dos and reminders. | HTML, three.js, Expo | [aguante.buildwithabhishek.dev](https://aguante.buildwithabhishek.dev) |
+| **Zancada** (early beta) | Gym and daily health tracker with workout plans, set logging, exercise videos, water, meal and sleep tracking, and body measurements. Built with Google AI Studio; not yet fully tested. Android and iPhone builds are made automatically with GitHub Actions. | React, TypeScript, Firebase Auth, Firestore, PWA, GitHub Actions | [trackmate-1.ai.studio](https://trackmate-1.ai.studio) · [Android APK](https://trackmate-1.ai.studio/Zancada.apk) |
+| **KharchaLog** (showcase release) | Free expense tracker for India. Log a spend in two taps, see monthly totals and sync across devices. It never reads your SMS. Android and iPhone builds are made automatically with GitHub Actions. | Ionic, Angular, ASP.NET Core API, GitHub Actions | [kharchalog.in](https://kharchalog.in) · [Android APK](https://kharchalog.in/#download) |
+| **Aguante** (early build) | A voice-controlled personal assistant for daily life with a sci-fi holographic look. Speak or type to track water, food, gym, money, medicines, to-dos and reminders. Natural-sounding voice that runs free in the browser, sign-in with Google or email and password (with password reset), entries synced across devices, and an optional Claude API key in Settings. Android and iPhone builds are made in the cloud; not public yet. | HTML, three.js, Firebase Auth, Firestore, Expo, GitHub Actions | [aguante.buildwithabhishek.dev](https://aguante.buildwithabhishek.dev) |
 
 **Proof it is real work:** 247 web tests, 23 API tests and a green CI pipeline. A privacy check in CI that fails the build on any outside request. A licence audit. A bug found by testing with real files and fixed.
 
@@ -41,7 +44,7 @@ FormSizer and KharchaLog are live. Next: interview-prep tools.
 | **ResumeRaah** | Resume builder and job tracker in Indian formats for freshers. | Most tools are priced in USD and ignore Indian résumé formats. |
 | **PadhaiLog** | Study timer, streaks and mock-test tracker for exam aspirants. | Built for UPSC, JEE, NEET and GATE habits. Validated with real users first. |
 | **Robot pet** | A pet-like robot. | In design now. |
-| **Portfolio site** | One page per project: problem, users, what broke, one number. | The case studies behind everything above. |
+| **Portfolio case studies** | One page per project: problem, users, what broke, one number. | The portfolio is live at [buildwithabhishek.dev](https://buildwithabhishek.dev); case studies come next. |
 
 Names are working titles and may change. I validate each idea with real users before building it out.
 
