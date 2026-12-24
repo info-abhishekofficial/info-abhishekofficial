@@ -29,7 +29,7 @@ FormSizer and KharchaLog are live. Next: interview-prep tools.
 | **FormSizer** | Resizes photos, signatures, PDFs and Word files to the exact size an Indian exam or government form asks for. **Files never leave your device.** | Angular 22, PWA, .NET 10 minimal API, SQLite, on-device image and PDF engines, Cloudflare Pages | [formsizer.com](https://formsizer.com) |
 | **Zancada** (early beta) | Gym and daily health tracker with workout plans, set logging, exercise videos, water, meal and sleep tracking, and body measurements. Built with Google AI Studio; not yet fully tested. | React, TypeScript, Firebase Auth, Firestore, PWA | [trackmate-1.ai.studio](https://trackmate-1.ai.studio) |
 | **KharchaLog** (showcase release) | Free expense tracker for India. Log a spend in two taps, see monthly totals and sync across devices. It never reads your SMS. | Ionic, Angular, ASP.NET Core API | [kharchalog.in](https://kharchalog.in) |
-| **Aguante** (early build) | A voice-controlled personal assistant for daily life with a sci-fi holographic look. Speak or type to track water, food, gym, money, medicines, to-dos and reminders. | HTML, three.js, Expo | Private build |
+| **Aguante** (early build) | A voice-controlled personal assistant for daily life with a sci-fi holographic look. Speak or type to track water, food, gym, money, medicines, to-dos and reminders. | HTML, three.js, Expo | [aguante.buildwithabhishek.dev](https://aguante.buildwithabhishek.dev) |
 
 **Proof it is real work:** 247 web tests, 23 API tests and a green CI pipeline. A privacy check in CI that fails the build on any outside request. A licence audit. A bug found by testing with real files and fixed.
 
