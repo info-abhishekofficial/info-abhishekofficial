@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://buildwithabhishek.dev"><img alt="Portfolio: buildwithabhishek.dev" src="https://img.shields.io/badge/PORTFOLIO-buildwithabhishek.dev-2b59ff?style=for-the-badge"></a>
   <a href="https://formsizer.com"><img alt="Live: formsizer.com" src="https://img.shields.io/badge/LIVE-formsizer.com-6d28d9?style=for-the-badge"></a>
+  <a href="mailto:hello@buildwithabhishek.dev"><img alt="Email: hello@buildwithabhishek.dev" src="https://img.shields.io/badge/EMAIL-hello%40buildwithabhishek.dev-0f766e?style=for-the-badge"></a>
   <a href="https://www.linkedin.com/in/digital-abhishek/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-digital--abhishek-0a66c2?style=for-the-badge"></a>
   <img alt="Open to senior .NET and forward deployed engineer roles" src="https://img.shields.io/badge/OPEN%20TO-Senior%20.NET%20%7C%20FDE-ff5fa2?style=for-the-badge">
 </p>
@@ -83,4 +84,4 @@ Names are working titles and may change. I validate each idea with real users be
 ## 📬 Let's talk
 
 Open to **Senior .NET Developer** and **Forward Deployed Engineer** roles (remote, hybrid or on-site).
-Message me on [LinkedIn](https://www.linkedin.com/in/digital-abhishek/). I also take freelance and product-collaboration work that mixes development with SEO.
+Email me at [hello@buildwithabhishek.dev](mailto:hello@buildwithabhishek.dev) or message me on [LinkedIn](https://www.linkedin.com/in/digital-abhishek/). I also take freelance and product-collaboration work that mixes development with SEO.
